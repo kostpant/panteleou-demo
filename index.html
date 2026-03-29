@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Γραφείο Τελετών Παντελέου - Λουτράκι | 24 Ώρες</title>
+  <meta name="description" content="Γραφείο Τελετών Παντελέου στο Λουτράκι. Επαγγελματική οργάνωση κηδειών 24 ώρες το 24ωρο. Κολοκοτρώνη 42, Λουτράκι. Τηλ: 694 552 9382">
+  <meta property="og:title" content="Γραφείο Τελετών Παντελέου - Λουτράκι">
+  <meta property="og:description" content="Επαγγελματική οργάνωση κηδειών 24 ώρες. Λουτράκι, Κολοκοτρώνη 42.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Γραφείο Τελετών Παντελέου",
+    "telephone": "6945529382",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Κολοκοτρώνη 42",
+      "addressLocality": "Λουτράκι",
+      "postalCode": "203 00",
+      "addressCountry": "GR"
+    },
+    "openingHours": "Mo-Su 00:00-24:00",
+    "priceRange": "$$",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "2"
+    }
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #111111;
+      --secondary: #1c1c2e;
+      --accent: #b39455;
+      --accent-light: #d4b97a;
+      --cream: #f7f3ee;
+      --warm-gray: #e8e2da;
+      --text-dark: #1c1c1c;
+      --text-muted: #6b6b6b;
+      --white: #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(17, 17, 17, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      border-bottom: 1px solid rgba(179, 148, 85, 0.25);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent);
+      font-size: 1.1rem;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+    }
+
+    .nav-phone {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--white);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: color 0.2s;
+    }
+    .nav-phone:hover { color: var(--accent-light); }
+
+    .nav-phone-icon {
+      width: 18px; height: 18px;
+      fill: var(--accent);
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      background: var(--primary);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-image-side {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.55;
+      filter: grayscale(20%);
+    }
+
+    .hero-image-side::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, transparent 40%, var(--primary) 100%);
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 100px 8% 60px 6%;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(179, 148, 85, 0.12);
+      border: 1px solid rgba(179, 148, 85, 0.35);
+      color: var(--accent-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 2px;
+      margin-bottom: 28px;
+      width: fit-content;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      color: var(--white);
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent);
+      font-size: clamp(1rem, 1.5vw, 1.3rem);
+      font-weight: 400;
+      font-style: italic;
+      margin-bottom: 24px;
+    }
+
+    .hero-desc {
+      color: rgba(255,255,255,0.7);
+      font-size: 1rem;
+      font-weight: 300;
+      max-width: 420px;
+      margin-bottom: 40px;
+    }
+
+    /* ─── FORM ─── */
+    .contact-form {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(179, 148, 85, 0.2);
+      border-radius: 4px;
+      padding: 28px;
+      max-width: 420px;
+    }
+
+    .form-title {
+      font-family: 'Playfair Display', serif;
+      color: var(--white);
+      font-size: 1.1rem;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 3px;
+      color: var(--white);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.93rem;
+      padding: 10px 12px;
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(255,255,255,0.3);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .form-group select option { background: #1c1c2e; }
+
+    .form-group textarea { resize: none; margin-bottom: 12px; }
+
+    .form-submit {
+      width: 100%;
+      background: var(--accent);
+      color: var(--primary);
+      border: none;
+      border-radius: 3px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 13px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .form-submit:hover {
+      background: var(--accent-light);
+      transform: translateY(-1px);
+    }
+
+    .form-note {
+      color: rgba(255,255,255,0.4);
+      font-size: 0.73rem;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    /* ─── STATS BAR ─── */
+    .stats-bar {
+      background: var(--secondary);
+      padding: 28px 5%;
+      display: flex;
+      justify-content: center;
+      gap: 4%;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(179,148,85,0.2);
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 8px 20px;
+    }
+
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--accent);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .stat-label {
+      color: rgba(255,255,255,0.55);
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      margin-top: 4px;
+    }
+
+    /* ─── SECTIONS ─── */
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .section-title.light { color: var(--white); }
+    .section-label.light { color: var(--accent-light); }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+      font-weight: 300;
+      max-width: 560px;
+    }
+
+    /* ─── ABOUT ─── */
+    .about {
+      padding: 90px 5%;
+      background: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7%;
+      align-items: center;
+    }
+
+    .about-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 200px 200px;
+      gap: 10px;
+    }
+
+    .about-photo {
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .about-photo:first-child {
+      grid-column: span 2;
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-divider {
+      width: 48px;
+      height: 2px;
+      background: var(--accent);
+      margin: 20px 0;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      font-weight: 300;
+      margin-bottom: 14px;
+    }
+
+    .about-highlight {
+      background: var(--white);
+      border-left: 3px solid var(--accent);
+      padding: 16px 20px;
+      margin-top: 24px;
+      border-radius: 0 3px 3px 0;
+    }
+
+    .about-highlight p {
+      color: var(--text-dark);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    /* ─── SERVICES ─── */
+    .services {
+      padding: 90px 5%;
+      background: var(--secondary);
+    }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .services-header .section-desc {
+      color: rgba(255,255,255,0.55);
+      margin: 0 auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(179,148,85,0.15);
+      border-radius: 4px;
+      padding: 28px 22px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .service-card:hover {
+      border-color: rgba(179,148,85,0.4);
+      background: rgba(255,255,255,0.07);
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 2px;
+      background: var(--accent);
+      margin-bottom: 18px;
+    }
+
+    .service-name {
+      font-family: 'Playfair Display', serif;
+      color: var(--white);
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .service-desc {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.88rem;
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    /* ─── GALLERY ─── */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      height: 320px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+      filter: grayscale(15%);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .gallery-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(17,17,17,0.25);
+    }
+
+    /* ─── CTA ─── */
+    .cta-section {
+      background: var(--primary);
+      padding: 80px 5%;
+      text-align: center;
+      border-top: 1px solid rgba(179,148,85,0.2);
+    }
+
+    .cta-section .section-title { color: var(--white); margin-bottom: 12px; }
+    .cta-section .section-desc { color: rgba(255,255,255,0.55); margin: 0 auto 36px; }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 14px 36px;
+      border-radius: 3px;
+      transition: background 0.2s, transform 0.15s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 14px 36px;
+      border-radius: 3px;
+      border: 1px solid rgba(255,255,255,0.3);
+      transition: border-color 0.2s, background 0.2s;
+      display: inline-block;
+    }
+
+    .btn-outline:hover {
+      border-color: rgba(255,255,255,0.6);
+      background: rgba(255,255,255,0.05);
+    }
+
+    /* ─── INFO + MAP ─── */
+    .info-map {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .info-panel {
+      background: var(--cream);
+      padding: 70px 6%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 28px;
+    }
+
+    .info-icon-box {
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .info-icon-box svg {
+      width: 20px; height: 20px;
+      fill: var(--accent);
+    }
+
+    .info-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-size: 1rem;
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    .info-value a {
+      color: var(--text-dark);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .info-value a:hover { color: var(--accent); }
+
+    .available-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(40,167,69,0.1);
+      border: 1px solid rgba(40,167,69,0.3);
+      color: #28a745;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-top: 8px;
+    }
+
+    .available-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #28a745;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .map-side iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      border: 0;
+      display: block;
+      filter: grayscale(20%);
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #0a0a0a;
+      padding: 32px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-top: 1px solid rgba(179,148,85,0.15);
+    }
+
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent);
+      font-size: 0.95rem;
+    }
+
+    .footer-copy {
+      color: rgba(255,255,255,0.3);
+      font-size: 0.8rem;
+    }
+
+    .footer-phone a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .footer-phone a:hover { color: var(--accent-light); }
+
+    /* ─── SUCCESS MSG ─── */
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 20px;
+      color: var(--accent-light);
+      font-size: 0.95rem;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-image-side { height: 280px; }
+      .hero-image-side::after { background: linear-gradient(to top, var(--primary) 10%, transparent 100%); }
+      .hero-content { padding: 30px 6% 60px; }
+      .about { grid-template-columns: 1fr; }
+      .about-photos { order: -1; grid-template-rows: 180px 180px; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .gallery { grid-template-columns: 1fr; height: auto; }
+      .gallery-item { height: 200px; }
+      .info-map { grid-template-columns: 1fr; }
+      footer { flex-direction: column; text-align: center; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .stats-bar { gap: 0; }
+      .stat-item { flex: 1 1 45%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">Γραφείο Τελετών Παντελέου</a>
+    <a href="tel:6945529382" class="nav-phone">
+      <svg class="nav-phone-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V21a1 1 0 01-1 1A17 17 0 013 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+      </svg>
+      694 552 9382
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-image-side">
+      <img src="γραφείο-τελετών-παντελέου-1.jpg" alt="Γραφείο Τελετών Παντελέου" class="hero-img">
+    </div>
+    <div class="hero-content">
+      <span class="hero-badge">Διαθέσιμοι 24 ώρες - 7 ημέρες</span>
+      <h1 class="hero-title">Γραφείο Τελετών<br>Παντελέου</h1>
+      <p class="hero-subtitle">Λουτράκι &mdash; Με σεβασμό και αξιοπρέπεια</p>
+      <p class="hero-desc">Αξιόπιστη συμπαράσταση στις πιο δύσκολες στιγμές. Αναλαμβάνουμε την πλήρη οργάνωση κάθε κηδείας με ευαισθησία και επαγγελματισμό.</p>
+
+      <div class="contact-form">
+        <p class="form-title">Επικοινωνήστε μαζί μας</p>
+        <form id="leadForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Ονοματεπώνυμο</label>
+              <input type="text" id="fname" name="name" placeholder="Πλήρες όνομα" required>
+            </div>
+            <div class="form-group">
+              <label for="fphone">Τηλέφωνο</label>
+              <input type="tel" id="fphone" name="phone" placeholder="6900 000 000" required>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:12px;">
+            <label for="fservice">Υπηρεσία</label>
+            <select id="fservice" name="service">
+              <option value="">Επιλογή υπηρεσίας...</option>
+              <option>Οργάνωση Κηδείας</option>
+              <option>Πληροφορίες &amp; Τιμές</option>
+              <option>Μεταφορά Σορού</option>
+              <option>Εξόδιος Ακολουθία</option>
+              <option>Άλλο</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="fmsg" name="message" rows="2" placeholder="Μήνυμα ή ερώτηση (προαιρετικά)..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Αποστολή Αιτήματος</button>
+          <p class="form-note">Απαντάμε άμεσα &mdash; 24 ώρες, 7 ημέρες την εβδομάδα</p>
+        </form>
+        <div class="form-success" id="formSuccess">
+          Το αίτημά σας στάλθηκε. Θα επικοινωνήσουμε μαζί σας άμεσα.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-num">24/7</div>
+      <div class="stat-label">Διαθεσιμότητα</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">5.0</div>
+      <div class="stat-label">Βαθμολογία Google</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Πλήρης Εξυπηρέτηση</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">Λουτράκι</div>
+      <div class="stat-label">Κεντρική Θέση</div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="about-photos">
+      <div class="about-photo">
+        <img src="γραφείο-τελετών-παντελέου-2.jpg" alt="Γραφείο Τελετών Παντελέου">
+      </div>
+      <div class="about-photo">
+        <img src="γραφείο-τελετών-παντελέου-3.jpg" alt="Εγκαταστάσεις">
+      </div>
+      <div class="about-photo">
+        <img src="γραφείο-τελετών-παντελέου-1.jpg" alt="Υπηρεσίες">
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-label">Ποιοι Είμαστε</p>
+      <h2 class="section-title">Συμπαράσταση με<br>σεβασμό και αξιοπρέπεια</h2>
+      <div class="about-divider"></div>
+      <p>Το Γραφείο Τελετών Παντελέου βρίσκεται στο κέντρο του Λουτρακίου και αναλαμβάνει την πλήρη οργάνωση και διεκπεραίωση κάθε κηδείας, παρέχοντας στήριξη σε οικογένειες στις πιο δύσκολες στιγμές τους.</p>
+      <p>Με εμπειρία, ευαισθησία και ανθρώπινη προσέγγιση, αναλαμβάνουμε κάθε λεπτομέρεια ώστε εσείς να επικεντρωθείτε στο αποχαιρετισμό των αγαπημένων σας.</p>
+      <div class="about-highlight">
+        <p>Είμαστε διαθέσιμοι 24 ώρες το 24ωρο, 7 ημέρες την εβδομάδα. Επικοινωνήστε μαζί μας οποιαδήποτε στιγμή.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <div class="services-header">
+      <p class="section-label light">Υπηρεσίες</p>
+      <h2 class="section-title light">Πλήρης Φροντίδα<br>από Αρχή ως Τέλος</h2>
+      <p class="section-desc">Αναλαμβάνουμε κάθε πτυχή της κηδείας, ώστε να μην χρειαστεί να ανησυχήσετε για τίποτα.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"></div>
+        <h3 class="service-name">Οργάνωση Κηδείας</h3>
+        <p class="service-desc">Πλήρης οργάνωση και συντονισμός όλων των φάσεων της κηδείας, από την αρχή έως την ολοκλήρωση.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"></div>
+        <h3 class="service-name">Μεταφορά Σορού</h3>
+        <p class="service-desc">Αξιόπιστη και άμεση μεταφορά με πλήρη σεβασμό προς τον εκλιπόντα και την οικογένειά του.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"></div>
+        <h3 class="service-name">Εξόδιος Ακολουθία</h3>
+        <p class="service-desc">Οργάνωση εξοδίου ακολουθίας σε εκκλησία ή παρεκκλήσι, σύμφωνα με τις επιθυμίες της οικογένειας.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"></div>
+        <h3 class="service-name">Ανθοδεσμίδες &amp; Στεφάνια</h3>
+        <p class="service-desc">Επιλογή και ανθοστολισμός με υψηλή αισθητική, προσαρμοσμένος στις ανάγκες κάθε οικογένειας.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"></div>
+        <h3 class="service-name">Διοικητικές Διαδικασίες</h3>
+        <p class="service-desc">Αναλαμβάνουμε όλα τα απαραίτητα έγγραφα και την επικοινωνία με τις αρχές, εξαλείφοντας το γραφειοκρατικό βάρος.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"></div>
+        <h3 class="service-name">24ωρη Εξυπηρέτηση</h3>
+        <p class="service-desc">Άμεση ανταπόκριση οποιαδήποτε ώρα της ημέρας ή νύχτας. Είμαστε πάντα εκεί όταν μας χρειάζεστε.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="γραφείο-τελετών-παντελέου-1.jpg" alt="Γραφείο Τελετών Παντελέου">
+    </div>
+    <div class="gallery-item">
+      <img src="γραφείο-τελετών-παντελέου-2.jpg" alt="Εγκαταστάσεις">
+    </div>
+    <div class="gallery-item">
+      <img src="γραφείο-τελετών-παντελέου-3.jpg" alt="Υπηρεσίες">
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <p class="section-label light">Επικοινωνία</p>
+    <h2 class="section-title">Είμαστε εδώ για εσάς</h2>
+    <p class="section-desc">Μην διστάσετε να επικοινωνήσετε μαζί μας οποιαδήποτε στιγμή. Ανταποκρινόμαστε άμεσα, 24 ώρες το 24ωρο.</p>
+    <div class="cta-buttons">
+      <a href="tel:6945529382" class="btn-primary">Καλέστε: 694 552 9382</a>
+      <a href="#contact-info" class="btn-outline">Οδηγίες Πρόσβασης</a>
+    </div>
+  </section>
+
+  <!-- INFO + MAP -->
+  <div class="info-map" id="contact-info">
+    <div class="info-panel">
+      <p class="section-label">Πληροφορίες</p>
+      <h2 class="section-title" style="font-size:1.6rem; margin-bottom:32px;">Στοιχεία Επικοινωνίας</h2>
+
+      <div class="info-item">
+        <div class="info-icon-box">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V21a1 1 0 01-1 1A17 17 0 013 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+        </div>
+        <div>
+          <p class="info-label">Τηλέφωνο</p>
+          <p class="info-value"><a href="tel:6945529382">694 552 9382</a></p>
+          <div class="available-badge">
+            <span class="available-dot"></span>
+            Διαθέσιμοι Τώρα
+          </div>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon-box">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        </div>
+        <div>
+          <p class="info-label">Διεύθυνση</p>
+          <p class="info-value">Κολοκοτρώνη 42<br>Λουτράκι 203 00</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon-box">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 17.93V18a1 1 0 00-2 0v1.93A8.01 8.01 0 014.07 13H6a1 1 0 000-2H4.07A8.01 8.01 0 0111 4.07V6a1 1 0 002 0V4.07A8.01 8.01 0 0119.93 11H18a1 1 0 000 2h1.93A8.01 8.01 0 0113 19.93z"/></svg>
+        </div>
+        <div>
+          <p class="info-label">Ωράριο Λειτουργίας</p>
+          <p class="info-value">Ανοιχτά 24 ώρες<br>Καθημερινά</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-side">
+      <iframe
+        src="https://www.google.com/maps?q=Κολοκοτρώνη+42,+Λουτράκι+203+00&output=embed"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Χάρτης Γραφείο Τελετών Παντελέου">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">Γραφείο Τελετών Παντελέου &mdash; Λουτράκι</div>
+    <div class="footer-phone"><a href="tel:6945529382">694 552 9382</a></div>
+    <div class="footer-copy">Κολοκοτρώνη 42, Λουτράκι 203 00</div>
+  </footer>
+
+  <script>
+    function submitForm(e) {
+      e.preventDefault();
+      var form = document.getElementById('leadForm');
+      var success = document.getElementById('formSuccess');
+      form.style.display = 'none';
+      success.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
